@@ -929,3 +929,89 @@ nav ul a:hover {
     }
 
 }
+/* HOMEPAGE EVENTS SECTION */
+
+.events-preview {
+    background: #f7eadc;
+    text-align: center;
+}
+
+.events-intro {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Event Card Layout */
+
+.home-events-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Individual Event Cards */
+
+.home-event-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.home-event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Event Images */
+
+.home-event-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Event Text */
+
+.home-event-content {
+    padding: 35px;
+    text-align: left;
+}
+
+.home-event-content h3 {
+    color: #8b1538;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.home-event-content p {
+    margin-bottom: 25px;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .home-events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-event-card img {
+        height: 230px;
+    }
+
+    .home-event-content {
+        padding: 25px;
+    }
+
+}
